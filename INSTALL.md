@@ -92,6 +92,11 @@ Demande-lui ce qu'il veut changer : rubriques, longueur, ton, annonces concurren
 
 ## Étape 5 : créer la tâche planifiée
 
+**Crée cette tâche seulement si elle sert.** S'il ne l'a pas déjà dit, demande-lui : « Voulez-vous que je prépare tout seul un récap chaque semaine pour vos vendeurs ? Sinon, vous me demandez un rapport quand vous en avez besoin. » (oui)
+
+- S'il dit non : **ne crée aucune tâche**. Dis-lui que il demande « rapport pour le vendeur du [adresse] » quand il veut, et passe à l'étape suivante.
+- S'il dit oui : crée-la comme ci-dessous. Avant de la créer, regarde dans ses tâches planifiées (**Cowork → Planifiés**) s'il en existe déjà une pour cet outil, par exemple après une réinstallation : si oui, mets-la à jour au lieu d'en créer une deuxième.
+
 Crée une tâche planifiée avec ton outil de planification. Si tu n'en as pas, guide-le dans l'app : **Cowork → Planifiés → Nouvelle tâche**, ou la commande `/schedule`.
 
 - **Nom :** Récaps vendeurs
@@ -105,7 +110,7 @@ La tâche lui envoie un mail quand des récaps sont prêts. Au premier envoi, Cl
 
 Termine par un message court :
 - « rapport pour le vendeur du [adresse] » : le rapport complet, à sa charte, et le mail d'envoi en brouillon ; il relit, joint le rapport et envoie ;
-- chaque [jour] à [heure], un récap court par vendeur [en brouillon / envoyé], et un mail pour lui quand ils sont prêts ;
+- s'il a voulu la tâche : chaque [jour] à [heure], un récap court par vendeur [en brouillon / envoyé], et un mail pour lui quand ils sont prêts ;
 - plus il note ses retours de visite, plus les rapports sont riches ;
 - les annonces concurrentes sont à l'essai : à vérifier avant d'envoyer, et il peut les retirer quand il veut ;
 - pour modifier : **Personnaliser → Skills**, menu **⋯** à côté de « rapport-vendeur », puis **Modifier avec Claude**, et dire ce qu'il faut changer (« ajoute une rubrique », « passe les récaps en envoi direct »). On peut aussi le demander dans une conversation : Claude propose la mise à jour avec un bouton à cliquer ;
